@@ -78,10 +78,10 @@
 		<p>svelte-put - a collection of utilities for Svelte land - MIT License</p>
 		<p>
 			built by <a class="c-link" href="https://vnphanquang.com">vnphanquang</a> and
-			<a class="c-link" href="https://github.com/vnphanquang/svelte-put/graphs/contributors">
+			<a class="c-link" href="https://github.com/vnphanquang/svelte-put/graphs/contributors?all=1">
 				friends
 			</a>
-			- no ai
+			- not agents
 		</p>
 	</div>
 </footer>
