@@ -23,6 +23,7 @@
 <script lang="ts">
 	let { slug, children, inter, intra }: DocLayoutProps = $props();
 
+	let normalisedSlug = $derived(slug.endsWith('/') ? slug.slice(0, -1) : slug);
 	let popoverInter: HTMLElement;
 
 	function handleClickLinkInInter() {
@@ -37,7 +38,7 @@
 			href={page.href}
 			title={page.title}
 			onclick={handleClickLinkInInter}
-			{...page.id === slug && { 'aria-current': true }}
+			{...page.id === normalisedSlug && { 'aria-current': true }}
 		>
 			{page.title}
 		</a>
