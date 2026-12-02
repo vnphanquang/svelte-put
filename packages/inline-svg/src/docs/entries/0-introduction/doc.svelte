@@ -75,8 +75,8 @@ Happy inlining SVGs! 👨‍💻
 [Svelte action]: https://svelte.dev/docs/svelte-action
 [Svelte preprocessor]: https://svelte.dev/docs/svelte-compiler#preprocess
 [Vite Plugin API]: https://vite.dev/guide/api-plugin
-[runtime]: ../runtime
-[compile-time]: ../compile-time
+[runtime]: ./runtime
+[compile-time]: ./compile-time
 [svelte-inline-svg]: https://github.com/robinscholz/svelte-inline-svg
 [vite-plugin-svelte-svg]: https://github.com/metafy-gg/vite-plugin-svelte-svg
 [svg-to-svelte]: https://github.com/metonym/svg-to-svelte
