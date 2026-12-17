@@ -29,7 +29,7 @@ Because of the philosophies above, you will find that the majority of packages r
 ...to encapsulate only the necessary logics and leave the UI to be defined by users.
 
 The trade-off, however, is that sometimes it takes verbose setup to achieve a desired system (such
-as in the case of [async-stack](/packages/async-stack) or [toc](/packages/toc)). In my own work,
+as in the case of [async-stack](../../packages/async-stack) or [toc](../../packages/toc)). In my own work,
 this has encouraged me to "own" my code and get familiar with pieces of the package; if issues or
 customisation demand arises, I will likely be more capable of providing solutions than say if I were
 to use a prebuilt component library.
