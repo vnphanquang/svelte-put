@@ -26,7 +26,7 @@ should already pass along the \`item\` prop to your component.
 
 ~~~svelte
 {#each stack.items as item (item.config.id)}
-	<item.render.component {...item.render.props()}
+	<item.render.component {...item.render.props()} />
 {/each}
 ~~~
 
