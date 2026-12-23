@@ -19,8 +19,8 @@
 		"ci:test": "vitest run --coverage"
 	},
 	"devDependencies": {
-		"@changesets/changelog-github": "^1.0.1",
-		"@changesets/cli": "^3.0.3",
+		"@changesets/changelog-github": "^2.0.1",
+		"@changesets/cli": "^3.2.0",
 		"@internals/docpage": "workspace:*",
 		"@svelte-put/toc": "workspace:*",
 		"@sveltejs/kit": "^3.7.0",
