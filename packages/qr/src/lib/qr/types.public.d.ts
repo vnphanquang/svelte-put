@@ -12,7 +12,7 @@ export type QRConfig = {
 	/** the data to encode in QR, typically an URL */
 	data: string;
 	/**
-	 * the quite zone along the edges of QR
+	 * the quiet zone along the edges of QR
 	 */
 	margin?: number;
 	/**

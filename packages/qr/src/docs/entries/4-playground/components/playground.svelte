@@ -186,8 +186,8 @@
 				<span class="c-infobox">
 					QR is rendered <a class="c-link" href="../svg">as SVG</a>.
 				</span>
-			</span></legend
-		>
+			</span>
+		</legend>
 		{#key resetCount}
 			<svelte:boundary>
 				<QR
@@ -255,7 +255,7 @@
 				<span>Margin:</span>
 				<input type="number" name="margin" bind:value={margin} min="0" />
 				<i class="c-infobox-anchor i i-[ph--info] h-5 w-5"></i>
-				<span class="c-infobox">The quite zone along the edge of a QR</span>
+				<span class="c-infobox">The quiet zone along the edge of a QR</span>
 			</label>
 		</div>
 	</fieldset>
