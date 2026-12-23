@@ -29,8 +29,8 @@
 		"@types/node": "24.19.0",
 		"@vitejs/devtools": "^0.8.3",
 		"@vitejs/devtools-vite": "^0.8.3",
-		"@vitest/coverage-v8": "^5.1.1",
-		"@vitest/ui": "^5.1.1",
+		"@vitest/coverage-v8": "^5.1.2",
+		"@vitest/ui": "^5.1.2",
 		"@vnphanquang/eslint-config": "^5.0.2",
 		"@vnphanquang/gach": "^2.1.0",
 		"@vnphanquang/markdown": "^2.0.2",
@@ -55,7 +55,7 @@
 		"svelte-check": "^4.8.2",
 		"typescript": "^6.0.3",
 		"vite": "^8.3.8",
-		"vitest": "^5.1.1"
+		"vitest": "^5.1.2"
 	},
 	"devEngines": {
 		"runtime": {
