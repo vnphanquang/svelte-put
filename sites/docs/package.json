@@ -54,7 +54,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@types/umami-browser": "^2.18.1",
 		"node-addon-api": "^8.9.2",
-		"node-gyp": "^13.1.0",
+		"node-gyp": "^13.2.0",
 		"tailwindcss": "^4.3.3",
 		"valibot": "^1.6.0",
 		"vite-plugin-qrcode": "^0.4.1"
