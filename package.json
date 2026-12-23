@@ -27,8 +27,8 @@
 		"@sveltejs/load-config": "^0.2.4",
 		"@sveltejs/vite-devtools-svelte": "^0.11.1",
 		"@types/node": "24.19.0",
-		"@vitejs/devtools": "^0.8.3",
-		"@vitejs/devtools-vite": "^0.8.3",
+		"@vitejs/devtools": "^0.9.2",
+		"@vitejs/devtools-vite": "^0.9.2",
 		"@vitest/coverage-v8": "^5.1.2",
 		"@vitest/ui": "^5.1.2",
 		"@vnphanquang/eslint-config": "^5.0.2",
@@ -54,7 +54,7 @@
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.2",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.8",
+		"vite": "^8.4.5",
 		"vitest": "^5.1.2"
 	},
 	"devEngines": {
