@@ -12,7 +12,7 @@
 
 {markdown`
 Since \`async-stack\` is headless, a working setup may require more than what is listed in the
-previous documentation pages. This page introduces some helpful UI-specific patterns to hopefully
+previous documentation pages. This text lists some helpful UI-specific patterns to hopefully
 aid you in your setup.
 
 ## Entry & Exit Transition
@@ -38,7 +38,7 @@ enhancement pattern to the stack UI setup. For example:
 {/each}
 ~~~
 
-The above exact transition pattern has been used throughout the documentation. Try the interative
+This exact transition pattern is used throughout this documentation. Try the interactive
 example in [Live Timeout Bar](#live-timeout-bar) and notice
 
 - the entry fly-in and exit fade-out animation (upon timeout or when you dismiss by clicking the x

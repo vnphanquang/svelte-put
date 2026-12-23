@@ -56,8 +56,8 @@ interface StackItem<Resolved> {
 
 ## Timeout Management
 
-If a \`StackItem\` has timeout specified in its config or given one when pushed, \`Stack\` sets up
-a \`setTimeout\` to automatically pop it in due time.
+If a \`StackItem\` has timeout specified in its predefined variant config or given one when pushed,
+\`Stack\` sets up a \`setTimeout\` to automatically pop it in due time.
 
 ~~~typescript
 const pushed = notiStack.push('info', { timeout: 3000 });
