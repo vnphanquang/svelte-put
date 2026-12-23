@@ -19,7 +19,17 @@ export const variables = defineEnvVars({
 	UMAMI_SCRIPT_ROOT: {
 		public: true,
 		static: true,
-		schema: dev ? v.optional(UmamiScriptRootSchema) : UmamiScriptRootSchema,
+		schema: dev
+			? v.optional(
+					v.union([
+						v.pipe(
+							v.literal(''),
+							v.transform((v) => v || undefined),
+						),
+						UmamiScriptRootSchema,
+					]),
+				)
+			: UmamiScriptRootSchema,
 		description: 'umami client script root url, leave blank to skip umami',
 	},
 	UMAMI_WEBSITE_ID: {
