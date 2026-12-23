@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.1
+
+### Patch Changes
+
+- [`d6e611a`](https://github.com/vnphanquang/svelte-put/commit/d6e611aacfc1953f0eb20b8548c1df150a9f603b) Thanks [@vnphanquang](https://github.com/vnphanquang)! - bump magic-string
+
 ## 5.0.0
 
 ### Major Changes
