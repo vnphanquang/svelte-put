@@ -56,7 +56,7 @@
 		"node-addon-api": "^8.9.2",
 		"node-gyp": "^13.1.0",
 		"tailwindcss": "^4.3.3",
-		"valibot": "^1.5.0",
+		"valibot": "^1.6.0",
 		"vite-plugin-qrcode": "^0.4.1"
 	}
 }
