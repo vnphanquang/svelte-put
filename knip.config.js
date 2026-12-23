@@ -31,6 +31,7 @@ export default defineConfig({
 		'sites/*': {
 			entry: ['src/env.ts', 'src/params.ts'],
 			ignoreDependencies: ['tailwindcss', 'node-addon-api', 'node-gyp', '@svelte-put/*'],
+			ignoreFiles: ['cloudflare.config.ts'],
 		},
 	},
 });

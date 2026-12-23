@@ -1,4 +1,3 @@
 .svelte-kit/
 build/
 .cloudflare/
-.wrangler/

@@ -87,7 +87,7 @@
 	},
 	"devDependencies": {
 		"@types/estree": "^1.0.9",
-		"svelte": "^5.59.2"
+		"svelte": "^5.63.0"
 	},
 	"dependencies": {
 		"github-slugger": "^2.0.0",
