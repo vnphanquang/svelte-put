@@ -133,7 +133,7 @@
 			</section>
 		</div>
 	</div>
-	<main class="desktop:border-x border-fill-200 @container">
+	<main class="desktop:border-x border-fill-200 @container" id="content">
 		{@render children?.()}
 	</main>
 </div>

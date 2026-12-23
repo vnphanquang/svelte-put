@@ -32,7 +32,7 @@
 		"@vitest/coverage-v8": "^5.1.1",
 		"@vitest/ui": "^5.1.1",
 		"@vnphanquang/eslint-config": "^5.0.2",
-		"@vnphanquang/gach": "^2.0.2",
+		"@vnphanquang/gach": "^2.1.0",
 		"@vnphanquang/markdown": "^2.0.2",
 		"dts-buddy": "^0.8.3",
 		"eslint": "10.15.0",

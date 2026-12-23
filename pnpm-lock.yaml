@@ -206,8 +206,8 @@ importers:
         specifier: ^5.0.2
         version: 5.0.2(@sveltejs/load-config@0.2.3)(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint-plugin-svelte@3.24.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(svelte@5.59.2(@typescript-eslint/types@8.71.1)))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@vnphanquang/gach':
-        specifier: ^2.0.2
-        version: 2.0.2(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.71.1))(vite@8.3.8))(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8))(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.33)(rolldown@1.2.19)(supports-color@10.2.2)(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8)
+        specifier: ^2.1.0
+        version: 2.1.0(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.71.1))(vite@8.3.8))(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8))(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.33)(rolldown@1.2.19)(supports-color@10.2.2)(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8)
       '@vnphanquang/markdown':
         specifier: ^2.0.2
         version: 2.0.2(supports-color@10.2.2)(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8)
@@ -2354,8 +2354,8 @@ packages:
       eslint-plugin-svelte:
         optional: true
 
-  '@vnphanquang/gach@2.0.2':
-    resolution: {integrity: sha512-sZ17m0dNMku4tMH6PTn19p/srwtoklIR7NYxF+60BzbianyTzC+hqPsPoNclhwIurZ5RQg5G4h8eYwGQtUuTzg==}
+  '@vnphanquang/gach@2.1.0':
+    resolution: {integrity: sha512-8AjB3DjpVbSeGBIUOOigo5xo362aJ5aQS0uYVJj4OPoVt0xuJNK13kv/o50cb3SUbhNseqMxQR8CCRTH8KxBvg==}
     peerDependencies:
       '@sveltejs/kit': '>=2.0.0'
       svelte: '>=5.0.0'
@@ -6730,7 +6730,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@vnphanquang/gach@2.0.2(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.71.1))(vite@8.3.8))(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8))(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.33)(rolldown@1.2.19)(supports-color@10.2.2)(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8)':
+  '@vnphanquang/gach@2.1.0(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.71.1))(vite@8.3.8))(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8))(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.33)(rolldown@1.2.19)(supports-color@10.2.2)(svelte@5.59.2(@typescript-eslint/types@8.71.1))(typescript@6.0.3)(vite@8.3.8)':
     dependencies:
       '@iconify-json/ph': 1.2.2
       '@iconify-json/simple-icons': 1.2.103

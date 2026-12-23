@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { DocLayout } from '@internals/docpage/components';
 	import { Toc } from '@svelte-put/toc';
-	import { ColorSchemeSwitch } from '@vnphanquang/gach/components';
+	import { ColorSchemeSwitch, QuickNavPopup } from '@vnphanquang/gach/components';
 
 	import { packages } from '#data/loader';
 	import { asset, resolve } from '$app/paths';
@@ -69,6 +69,37 @@
 <DocLayout {slug} inter={{ links, title: params.pkg }} intra={{ toc }}>
 	{@render children()}
 </DocLayout>
+
+<!-- FIXME: usage of css import within QuickNavPopup is not recognised in dev. Please investigate -->
+<QuickNavPopup
+	start={[
+		{
+			aria: 'Packages',
+			iconClass: 'i-[ph--list-bullets]',
+			href: resolve('/(docs)/[...slug]', { slug: 'overview' }),
+		},
+		{
+			aria: 'Github',
+			iconClass: 'i-[ph--github-logo]',
+			href: 'https://github.com/vnphanquang/svelte-put',
+			external: true,
+		},
+	]}
+	end={[
+		{
+			aria: 'Say hi',
+			iconClass: 'i-[ph--hand-waving]',
+			href: 'https://github.com/vnphanquang/svelte-put/discussions/223',
+			external: true,
+		},
+		{
+			aria: 'Donate',
+			iconClass: 'i-[ph--hand-coins]',
+			href: 'https://github.com/sponsors/vnphanquang',
+			external: true,
+		},
+	]}
+/>
 
 <footer class="max-w-pad">
 	<div
