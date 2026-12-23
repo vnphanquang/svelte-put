@@ -86,7 +86,7 @@
 		"url": "https://github.com/vnphanquang/svelte-put/issues"
 	},
 	"devDependencies": {
-		"@types/estree": "^1.0.9",
+		"@types/estree": "^1.0.11",
 		"svelte": "^5.63.0"
 	},
 	"dependencies": {
