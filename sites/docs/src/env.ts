@@ -16,7 +16,7 @@ export const variables = defineEnvVars({
 		schema: v.optional(v.string(), 'color-scheme'),
 		description: 'cookie name to store color-scheme user preference',
 	},
-	UMAMI_SCRIPT_ROOT: {
+	UMAMI_ROOT: {
 		public: true,
 		static: true,
 		schema: dev
