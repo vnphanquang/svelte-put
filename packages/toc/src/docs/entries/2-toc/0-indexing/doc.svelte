@@ -21,8 +21,7 @@ import { Toc } from '@svelte-put/toc';
 const toc = new Toc();
 ~~~
 
-This text discusses the mandatory indexing setup for \`Toc\` to work, as well as options for
-customisations.
+This text discusses the indexing setup for \`Toc\` to work and customisation options.
 
 ## Runtime Dynamic Indexing
 
@@ -47,7 +46,7 @@ This will:
 >
 > 1. look for matching elements,
 > 2. slugify the text content into \`id\` attribute,
-> 3. [insert anchor tag](#anchor-tag-insertion), if instructed so.
+> 3. [insert anchor tag](#anchor-tag-insertion), unless instructed not to.
 
 Notice the \`.index()\` method is namespaced under \`runtime\` to signify the fact that this operation
 is runtime-only. That is, it [requires Javascript](https://www.kryogenix.org/code/browser/everyonehasjs.html).
@@ -69,7 +68,7 @@ improve the initial load...
 ### Skipping Runtime Indexing
 
 If you can assert that your relevant content is completely static, e.g. there is no dynamically inserted
-content, skip runtime parsing, i.e. \`toc.runtime.index()\` to save resources:
+content, simply skip runtime parsing, i.e. \`toc.runtime.index()\`:
 
 ~~~svelte
 <main {...toc.runtime.index()}> <!-- [!code --] -->
@@ -79,8 +78,8 @@ content, skip runtime parsing, i.e. \`toc.runtime.index()\` to save resources:
 ## Manual Data
 
 [Prefilling compile-time data](#prefilling-compile-time-data) works because the \`Toc\` constructor
-accepts an \`items\` option, which \`compileToc()\` will provide. Using the same API also allows custom
-data:
+accepts an \`items\` option, which \`compileToc()\` will provide. This means you are free to define
+custom data...
 
 ~~~typescript #typehint
 import { Toc } from '@svelte-put/toc';
@@ -98,6 +97,9 @@ const toc = new Toc({
 	],
 });
 ~~~
+
+...just be aware that when runtime indexing kicks in, the \`items\` content may change depending on
+your actual indexable content.
 
 ## Reactivity and Re-Indexing
 
@@ -169,7 +171,7 @@ const toc = new Toc({
 
 ### Attributes & CSS Variables
 
-\`Toc\` will set some attributes that act as marker and assist other parts of the library, e.g. for [styling]:
+\`Toc\` will set some attributes that act as readonly markers to assist other parts of the library, e.g. for [styling]
 
 - \`id\` (or what set in \`.index.idAttribute\`): to the generated slug, if not already,
 - \`data-toc-index\`: a comma-separated string with values:

@@ -76,7 +76,7 @@ like this:
 
 ~~~
 
-Read on for more information, or see if your content is completely static.
+Read on for more information, or see [Compile-time] if your content is completely static.
 
 [Svelte preprocessor]: https://svelte.dev/docs/svelte-compiler#preprocess
 [compile-time]: ./compile-time
