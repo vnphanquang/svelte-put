@@ -1,5 +1,13 @@
 # @svelte-put/toc
 
+## 7.0.1
+
+### Patch Changes
+
+- [`6f0d571`](https://github.com/vnphanquang/svelte-put/commit/6f0d571dc2fb85472dae434b0f6698cf37170110) Thanks [@vnphanquang](https://github.com/vnphanquang)! - bump estree typing
+
+- [`d6e611a`](https://github.com/vnphanquang/svelte-put/commit/d6e611aacfc1953f0eb20b8548c1df150a9f603b) Thanks [@vnphanquang](https://github.com/vnphanquang)! - bump magic-string
+
 ## 7.0.0
 
 ### Major Changes
